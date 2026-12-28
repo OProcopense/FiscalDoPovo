@@ -1,0 +1,15 @@
+{
+  "nome_do_site": "Procopiolandia",
+  "frase": "O raio-X da Câmara de Cornélio Procópio.",
+  "cidade": "Cornélio Procópio",
+  "uf": "PR",
+  "endereco_do_sistema": "https://sapl.cornelioprocopio.pr.leg.br",
+  "endereco_do_site": "https://github.com",
+  "responsavel": "Rogério Cunha",
+  "satira": true,
+  "salario_mensal": 0,
+  "lei_do_salario": "",
+  "link_da_lei": "",
+  "obs_salario": "",
+  "apelidos": {}
+}
